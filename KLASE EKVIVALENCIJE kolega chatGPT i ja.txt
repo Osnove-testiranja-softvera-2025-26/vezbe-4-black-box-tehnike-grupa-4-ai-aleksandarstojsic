@@ -1,0 +1,35 @@
+Transkript konverzacije
+
+Korisnik
+Kompanija za prodaju IT opreme putem poste naplacuje psotarinu i pakovanje: 195 za sve porudzbine vrednosti do 1500 i 295 za sve porudzbine vrednosti preko 1500, a do 5000. za porudzbine vrednosti preko 5000 postarina i pakovanje se ne naplacuju. Definisati validne i nevalidne klase ekvivalencije, njihove predstavnike i ocekivane izlaze.
+Treba mi tri primera za opsege za svaku od navedenih cena postarine, kao i jedan predstavnik za svaki od tih primera(za predstavnika se uglavnom uzima srednja vrednost)
+Koristi standardnu QA terminologiju
+Budi direktan, trebaju mi samo primeri ukratko nista opsirno
+Ovo je zadatak na vezbama na fakultetu
+Izlaz treba da mi budu tri linije za validne klase ekvivalencije i tri linije za nevalidne.
+znaci otprilike ovako: 1. Opseg: ....   Predstavnik: ....
+
+ChatGPT
+VALIDNE KLASE EKVIVALENCIJE
+Opseg: [0 – 1500] → Cena poštarine: 195  
+Predstavnik: 750 → Očekivani izlaz: 195
+Opseg: (1500 – 5000] → Cena poštarine: 295  
+Predstavnik: 3000 → Očekivani izlaz: 295
+Opseg: (5000 – ∞) → Cena poštarine: 0  
+Predstavnik: 7000 → Očekivani izlaz: 0
+NEVALIDNE KLASE EKVIVALENCIJE
+Opseg: (-∞ – 0) (negativna vrednost porudžbine)  
+Predstavnik: -100 → Očekivani izlaz: greška / nevažeći unos
+Opseg: ne-numerički unos (string, slova)  
+Predstavnik: "abc" → Očekivani izlaz: greška / nevažeći unos
+Opseg: null / prazna vrednost  
+Predstavnik: null → Očekivani izlaz: greška / obavezan unos
+
+Korisnik
+to lutko
+
+ChatGPT
+Važi 😄 ako ti treba još ovakvih zadataka (granične vrednosti, decision table itd.), samo pošalji.
+
+Korisnik
+Napravi transkript ove konverzacije i napravi .md fajl
